@@ -9,3 +9,5 @@ Persönlicher Überblick über Konten, Ausgaben und Vermögen – im Browser, oh
 - Am Handy: Seite öffnen und „Zum Home-Bildschirm“ wählen. Am iPhone ist das wichtig, sonst löscht Safari die Daten nach etwa 7 Tagen ohne Nutzung.
 
 Dieses Projekt enthält nur die veröffentlichte App. Die Entwicklung findet in einem eigenen, privaten Projekt statt.
+
+© 2026 FinanzNavigator. Alle Rechte vorbehalten – siehe [LICENSE](LICENSE).
